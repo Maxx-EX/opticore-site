@@ -1,0 +1,15 @@
+{
+  "versionCode": 58,
+  "versionName": "1.34.0",
+  "date": "2026-12-06",
+  "size": "3.4 MB",
+  "apk": "https://aka.doubaocdn.com/s/TQ5HzW7LoZ",
+  "notes": [
+    "色度颗粒：改到半分辨率做，R-G / B-G 的 σ 从 9.2/11.0 降到 0.97/1.10",
+    "孤立噪点单独处理：邻居一致才替换，细线不动，满天星消失",
+    "噪声估计换成低尾 / 中位 / RMS 三个量分工，门限跟输出域对齐",
+    "修掉锐化滑到 0 时按快门必崩的空指针（ASan 复现）",
+    "公式手册补第 17 章（20 页）"
+  ],
+  "source": "https://aka.doubaocdn.com/s/63TDkElt5w"
+}
